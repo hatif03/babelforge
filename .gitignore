@@ -1,0 +1,21 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+web/.env*
+!web/.env.example
+
+# Expo (future)
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local overrides
+.claude/settings.local.json
